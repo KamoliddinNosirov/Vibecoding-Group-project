@@ -1,12 +1,197 @@
 <!DOCTYPE html>
 <html lang="uz">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Yo‘lchi — Bosh sahifa</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yo‘lchi — Ichki turizm agentligi</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <h1>Hozircha hechnarsa mavjud emas</h1>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Yo‘lchi bosh sahifasi">
+        <span class="brand-logo" aria-hidden="true"></span>
+        <span class="brand-name">Yo‘lchi</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Asosiy navigatsiya">
+        <a href="index.html" class="nav-link active" aria-current="page">Bosh sahifa</a>
+        <a href="turlar.html" class="nav-link">Turlar</a>
+        <a href="buyurtma.html" class="nav-link">Buyurtma</a>
+        <a href="tel:+998900000000" class="btn btn-primary header-cta">+998 90 000 00 00</a>
+      </nav>
+      <!-- <h1>salom</h1> -->
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <p class="hero-eyebrow">Ichki turizm agentligi</p>
+            <h1 class="hero-title">O‘zbekistonni biz bilan kashf eting</h1>
+            <p class="hero-subtitle">
+              Samarqanddan Xivagacha — transport, mehmonxona va gid bilan tayyor turlar.
+            </p>
+            <div class="hero-actions">
+              <a href="#yonalishlar" class="btn btn-primary">Turlarni ko‘rish</a>
+              <a href="#aloqa" class="btn btn-outline">Bepul maslahat</a>
+            </div>
+          </div>
+
+          <div class="hero-media">
+            <img class="hero-image" src="images/registon.jpg" alt="Registon maydoni, Samarqand" />
+          </div>
+        </div>
+
+        <form class="search-bar" action="turlar.html" method="get" aria-label="Tur qidirish">
+          <div class="search-field">
+            <label for="destination" class="search-label">Qayerga?</label>
+            <input
+              id="destination"
+              name="qayerga"
+              type="text"
+              class="search-input"
+              value="Samarqand"
+              placeholder="Shahar nomi"
+            />
+          </div>
+
+          <div class="search-field">
+            <label for="travel-date" class="search-label">Sana</label>
+            <input
+              id="travel-date"
+              name="sana"
+              type="text"
+              class="search-input"
+              value="14-dekabr"
+              placeholder="Sanani kiriting"
+            />
+          </div>
+
+          <div class="search-field">
+            <label for="guests" class="search-label">Necha kishi</label>
+            <input
+              id="guests"
+              name="kishi"
+              type="text"
+              class="search-input"
+              value="2 kishi"
+              placeholder="Sayohatchilar soni"
+            />
+          </div>
+
+          <button type="submit" class="btn btn-primary search-submit">Qidirish</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="yonalishlar" class="section destinations">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Mashhur yo‘nalishlar</h2>
+          <p class="section-subtitle">Narxlar bir kishi uchun (namuna).</p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="tour-card">
+            <img class="tour-image" src="images/samarqand.jpg" alt="Samarqand, Registon maydoni" />
+            <div class="tour-body">
+              <h3 class="tour-title">Samarqand</h3>
+              <p class="tour-meta">1 kun · avtobus</p>
+              <div class="tour-footer">
+                <span class="tour-price">450 000 so‘mdan</span>
+                <a href="turlar.html#samarqand" class="btn btn-outline btn-sm">Batafsil</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="tour-card">
+            <img class="tour-image" src="images/buxoro.jpg" alt="Buxoro, Poyi Kalon majmuasi" />
+            <div class="tour-body">
+              <h3 class="tour-title">Buxoro</h3>
+              <p class="tour-meta">2 kun · poyezd</p>
+              <div class="tour-footer">
+                <span class="tour-price">1 200 000 so‘mdan</span>
+                <a href="turlar.html#buxoro" class="btn btn-outline btn-sm">Batafsil</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="tour-card">
+            <img class="tour-image" src="images/xiva.jpg" alt="Xiva, Ichan qal'a" />
+            <div class="tour-body">
+              <h3 class="tour-title">Xiva</h3>
+              <p class="tour-meta">3 kun · poyezd</p>
+              <div class="tour-footer">
+                <span class="tour-price">1 900 000 so‘mdan</span>
+                <a href="turlar.html#xiva" class="btn btn-outline btn-sm">Batafsil</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section features">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Nega Yo‘lchi?</h2>
+        </div>
+
+        <div class="cards-grid">
+          <article class="feature-card">
+            <span class="feature-badge">01</span>
+            <h3 class="feature-title">Hammasi bir narxda</h3>
+            <p class="feature-text">Yo‘l, mehmonxona, gid va kirish chiptalari.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-badge">02</span>
+            <h3 class="feature-title">Kichik guruhlar</h3>
+            <p class="feature-text">Guruhda 15 kishidan ko‘p emas.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-badge">03</span>
+            <h3 class="feature-title">24/7 aloqa</h3>
+            <p class="feature-text">Sayohat davomida menejer doim aloqada.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="aloqa" class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <p class="footer-brand">Yo‘lchi</p>
+          <p class="footer-text">Ichki turizm agentligi · Farg‘ona</p>
+        </div>
+
+        <div class="footer-col">
+          <h2 class="footer-heading">Aloqa</h2>
+          <ul class="footer-list">
+            <li>Farg‘ona sh., Navoiy ko‘chasi, 20</li>
+            <li><a href="tel:+998900000000">+998 90 000 00 00</a></li>
+            <li>Dush–Shan 09:00–19:00</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h2 class="footer-heading">Sahifalar</h2>
+          <ul class="footer-list">
+            <li><a href="index.html">Bosh sahifa</a></li>
+            <li><a href="turlar.html">Turlar</a></li>
+            <li><a href="buyurtma.html">Buyurtma</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="footer-copy">© 2026 Yo‘lchi · o‘quv loyihasi</p>
+    </div>
+  </footer>
 </body>
 </html>
