@@ -3,10 +3,235 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Yo‘lchi — Turlar</title>
+  <title>Turlar — Yo‘lchi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Hozircha hechnarsa mavjud emas</h1>
+
+  <!-- Header (umumiy qism — barcha sahifalarda bir xil) -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <img src="assets/logo.svg" alt="Yo‘lchi logotipi" class="logo-icon">
+        <span class="logo-text">Yo‘lchi</span>
+      </a>
+
+      <nav class="header-nav" aria-label="Asosiy navigatsiya">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Bosh sahifa</a></li>
+          <li><a href="turlar.html" class="nav-link active">Turlar</a></li>
+          <li><a href="buyurtma.html" class="nav-link">Buyurtma</a></li>
+        </ul>
+        <a href="tel:+998900000000" class="btn btn-primary header-phone">+998 90 000 00 00</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Turlar bo‘limi -->
+    <section class="section-block tours-section">
+      <div class="container">
+        <div class="section-header">
+          <h1 class="section-title">Turlar</h1>
+          <p class="section-subtitle">Hamma narxlar bir kishi uchun, so‘mda (namuna).</p>
+        </div>
+
+        <div class="filter-pills" role="group" aria-label="Turlar toifalari">
+          <button type="button" class="filter-pill active" data-filter="all" aria-pressed="true">Hammasi</button>
+          <button type="button" class="filter-pill" data-filter="1-kunlik" aria-pressed="false">1 kunlik</button>
+          <button type="button" class="filter-pill" data-filter="2-3-kunlik" aria-pressed="false">2–3 kunlik</button>
+          <button type="button" class="filter-pill" data-filter="tog" aria-pressed="false">Tog‘ sayohati</button>
+        </div>
+
+        <div class="cards-grid" id="toursGrid">
+          <article class="tour-card" id="samarqand" data-category="1-kunlik">
+            <div class="tour-card-media">
+              <img src="assets/samarqand.jpg" alt="Samarqand">
+            </div>
+            <div class="tour-card-body">
+              <h2 class="tour-card-title">Samarqand</h2>
+              <p class="tour-card-meta">1 kun · avtobus</p>
+              <div class="tour-card-footer">
+                <span class="tour-card-price">450 000 so‘mdan</span>
+                <a href="buyurtma.html" class="btn btn-secondary btn-sm">Batafsil</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="tour-card" id="buxoro" data-category="2-3-kunlik">
+            <div class="tour-card-media">
+              <img src="assets/buxoro.jpg" alt="Buxoro">
+            </div>
+            <div class="tour-card-body">
+              <h2 class="tour-card-title">Buxoro</h2>
+              <p class="tour-card-meta">2 kun · poyezd</p>
+              <div class="tour-card-footer">
+                <span class="tour-card-price">1 200 000 so‘mdan</span>
+                <a href="buyurtma.html" class="btn btn-secondary btn-sm">Batafsil</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="tour-card" id="xiva" data-category="2-3-kunlik">
+            <div class="tour-card-media">
+              <img src="assets/xiva.jpg" alt="Xiva, Ichan qal’a">
+            </div>
+            <div class="tour-card-body">
+              <h2 class="tour-card-title">Xiva</h2>
+              <p class="tour-card-meta">3 kun · poyezd</p>
+              <div class="tour-card-footer">
+                <span class="tour-card-price">1 900 000 so‘mdan</span>
+                <a href="buyurtma.html" class="btn btn-secondary btn-sm">Batafsil</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="tour-card" id="chimyon" data-category="1-kunlik tog">
+            <div class="tour-card-media">
+              <img src="assets/chimyon.jpg" alt="Chimyon tog‘lari">
+            </div>
+            <div class="tour-card-body">
+              <h2 class="tour-card-title">Chimyon tog‘lari</h2>
+              <p class="tour-card-meta">1 kun · avtobus</p>
+              <div class="tour-card-footer">
+                <span class="tour-card-price">350 000 so‘mdan</span>
+                <a href="buyurtma.html" class="btn btn-secondary btn-sm">Batafsil</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="tour-card" id="zomin" data-category="2-3-kunlik tog">
+            <div class="tour-card-media">
+              <img src="assets/zomin.jpg" alt="Zomin">
+            </div>
+            <div class="tour-card-body">
+              <h2 class="tour-card-title">Zomin</h2>
+              <p class="tour-card-meta">2 kun · avtobus</p>
+              <div class="tour-card-footer">
+                <span class="tour-card-price">900 000 so‘mdan</span>
+                <a href="buyurtma.html" class="btn btn-secondary btn-sm">Batafsil</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="tour-card" id="nurota" data-category="2-3-kunlik">
+            <div class="tour-card-media">
+              <img src="assets/aydarkol.jpg" alt="Nurota va Aydarko‘l">
+            </div>
+            <div class="tour-card-body">
+              <h2 class="tour-card-title">Nurota va Aydarko‘l</h2>
+              <p class="tour-card-meta">2 kun · avtobus</p>
+              <div class="tour-card-footer">
+                <span class="tour-card-price">1 100 000 so‘mdan</span>
+                <a href="buyurtma.html" class="btn btn-secondary btn-sm">Batafsil</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="tours-empty" id="toursEmpty" role="status" aria-live="polite">
+          So‘rovingiz bo‘yicha turlar topilmadi. «Hammasi» tugmasini bosib barcha yo‘nalishlarni ko‘ring.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer (umumiy qism — barcha sahifalarda bir xil) -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-columns">
+        <div class="footer-brand">
+          <p class="footer-brand-name">Yo‘lchi</p>
+          <p class="footer-brand-sub">Ichki turizm agentligi · Farg‘ona</p>
+        </div>
+
+        <div class="footer-col">
+          <p class="footer-col-title">Aloqa</p>
+          <p class="footer-col-item">Farg‘ona sh., Navoiy ko‘chasi, 20</p>
+          <a href="tel:+998900000000" class="footer-col-link">+998 90 000 00 00</a>
+          <p class="footer-col-item">Dush–Shan 09:00–19:00</p>
+        </div>
+
+        <div class="footer-col">
+          <p class="footer-col-title">Sahifalar</p>
+          <a href="index.html" class="footer-col-link">Bosh sahifa</a>
+          <a href="turlar.html" class="footer-col-link">Turlar</a>
+          <a href="buyurtma.html" class="footer-col-link">Buyurtma</a>
+        </div>
+      </div>
+
+      <p class="footer-copy">© 2026 Yo‘lchi · o‘quv loyihasi</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const pills = document.querySelectorAll('.filter-pill');
+      const cards = document.querySelectorAll('#toursGrid .tour-card');
+      const emptyMessage = document.getElementById('toursEmpty');
+
+      function applyCategoryFilter(filter) {
+        let visibleCount = 0;
+
+        pills.forEach(function (pill) {
+          const isActive = pill.dataset.filter === filter;
+          pill.classList.toggle('active', isActive);
+          pill.setAttribute('aria-pressed', String(isActive));
+        });
+
+        cards.forEach(function (card) {
+          const categories = (card.dataset.category || '').split(/\s+/);
+          const matches = filter === 'all' || categories.includes(filter);
+          card.classList.toggle('is-hidden', !matches);
+          if (matches) {
+            visibleCount += 1;
+          }
+        });
+
+        emptyMessage.classList.toggle('visible', visibleCount === 0);
+      }
+
+      function applySearchQuery(query) {
+        const normalized = query.trim().toLowerCase();
+        if (!normalized) {
+          applyCategoryFilter('all');
+          return;
+        }
+
+        let visibleCount = 0;
+        pills.forEach(function (pill) {
+          pill.classList.remove('active');
+          pill.setAttribute('aria-pressed', 'false');
+        });
+
+        cards.forEach(function (card) {
+          const text = card.textContent.toLowerCase();
+          const matches = text.includes(normalized);
+          card.classList.toggle('is-hidden', !matches);
+          if (matches) {
+            visibleCount += 1;
+          }
+        });
+
+        emptyMessage.classList.toggle('visible', visibleCount === 0);
+      }
+
+      pills.forEach(function (pill) {
+        pill.addEventListener('click', function () {
+          applyCategoryFilter(pill.dataset.filter);
+        });
+      });
+
+      const params = new URLSearchParams(window.location.search);
+      const searchPlace = params.get('qayerga');
+      if (searchPlace && searchPlace.trim()) {
+        applySearchQuery(searchPlace);
+      }
+    })();
+  </script>
+
 </body>
 </html>
