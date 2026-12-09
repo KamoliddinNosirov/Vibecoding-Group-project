@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buyurtma — Yo‘lchi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header (umumiy qism — barcha sahifalarda bir xil) -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <img src="assets/logo.svg" alt="Yo‘lchi logotipi" class="logo-icon">
+        <span class="logo-text">Yo‘lchi</span>
+      </a>
+
+      <nav class="header-nav" aria-label="Asosiy navigatsiya">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Bosh sahifa</a></li>
+          <li><a href="turlar.html" class="nav-link">Turlar</a></li>
+          <li><a href="buyurtma.html" class="nav-link active">Buyurtma</a></li>
+        </ul>
+        <a href="tel:+998900000000" class="btn btn-primary header-phone">+998 90 000 00 00</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Forma bo‘limi -->
+    <section class="order-section">
+      <div class="container order-layout">
+        <form class="order-form-card" id="orderForm">
+          <h1 class="order-form-title">Turga buyurtma</h1>
+          <p class="order-form-subtitle">
+            Formani to‘ldiring — menejer 30 daqiqa ichida qo‘ng‘iroq qiladi.
+          </p>
+
+          <div class="form-group">
+            <label for="ism">Ismingiz</label>
+            <input id="ism" name="ism" type="text" class="form-control" placeholder="Masalan: Sardor" required>
+          </div>
+
+          <div class="form-group">
+            <label for="telefon">Telefon</label>
+            <input id="telefon" name="telefon" type="tel" class="form-control" placeholder="+998 __ ___ __ __" required>
+          </div>
+
+          <div class="form-group">
+            <label for="tur">Tur</label>
+            <select id="tur" name="tur" class="form-control">
+              <option value="Samarqand, 1 kun" data-price="450000" selected>Samarqand — 1 kun</option>
+              <option value="Buxoro, 2 kun" data-price="1200000">Buxoro — 2 kun</option>
+              <option value="Xiva, 3 kun" data-price="1900000">Xiva — 3 kun</option>
+              <option value="Chimyon tog‘lari, 1 kun" data-price="350000">Chimyon tog‘lari — 1 kun</option>
+              <option value="Zomin, 2 kun" data-price="850000">Zomin — 2 kun</option>
+              <option value="Nurota va Aydarko‘l, 2 kun" data-price="1100000">Nurota va Aydarko‘l — 2 kun</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="sana">Sana</label>
+            <input id="sana" name="sana" type="text" class="form-control" placeholder="kk.oo.yyyy">
+          </div>
+
+          <div class="form-group">
+            <label for="kishi">Necha kishi</label>
+            <input id="kishi" name="kishi" type="number" class="form-control" min="1" max="50" placeholder="2">
+          </div>
+
+          <div class="form-group">
+            <label for="izoh">Izoh</label>
+            <textarea id="izoh" name="izoh" class="form-control" placeholder="Qo‘shimcha istaklar"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Buyurtma berish</button>
+
+          <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+        </form>
+
+        <aside class="order-summary-card" aria-label="Buyurtma ma’lumotlari">
+          <h2 class="order-summary-title">Buyurtmangiz</h2>
+
+          <div class="summary-item">
+            <span class="summary-label">Tur</span>
+            <span class="summary-value" id="summaryTur">Samarqand, 1 kun</span>
+          </div>
+
+          <div class="summary-item">
+            <span class="summary-label">Sana</span>
+            <span class="summary-value" id="summarySana">14-dekabr</span>
+          </div>
+
+          <div class="summary-item">
+            <span class="summary-label">Kishi</span>
+            <span class="summary-value" id="summaryKishi">2</span>
+          </div>
+
+          <div class="summary-item">
+            <span class="summary-label">Jami</span>
+            <span class="summary-value" id="summaryJami">900 000 so‘m</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Savol-javob bo‘limi -->
+    <section class="section-block">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Ko‘p beriladigan savollar</h2>
+        </div>
+
+        <div class="faq-list">
+          <article class="faq-item">
+            <h3 class="faq-question">To‘lov qanday bo‘ladi?</h3>
+            <p class="faq-answer">Naqd yoki karta bilan, sayohatdan oldin.</p>
+          </article>
+
+          <article class="faq-item">
+            <h3 class="faq-question">Bekor qilsam pul qaytadimi?</h3>
+            <p class="faq-answer">3 kun oldin bekor qilinsa — to‘liq qaytariladi.</p>
+          </article>
+
+          <article class="faq-item">
+            <h3 class="faq-question">Bolalar uchun chegirma bormi?</h3>
+            <p class="faq-answer">7 yoshgacha — 50% chegirma.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer (umumiy qism — barcha sahifalarda bir xil) -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-columns">
+        <div class="footer-brand">
+          <p class="footer-brand-name">Yo‘lchi</p>
+          <p class="footer-brand-sub">Ichki turizm agentligi · Farg‘ona</p>
+        </div>
+
+        <div class="footer-col">
+          <p class="footer-col-title">Aloqa</p>
+          <p class="footer-col-item">Farg‘ona sh., Navoiy ko‘chasi, 20</p>
+          <a href="tel:+998900000000" class="footer-col-link">+998 90 000 00 00</a>
+          <p class="footer-col-item">Dush–Shan 09:00–19:00</p>
+        </div>
+
+        <div class="footer-col">
+          <p class="footer-col-title">Sahifalar</p>
+          <a href="index.html" class="footer-col-link">Bosh sahifa</a>
+          <a href="turlar.html" class="footer-col-link">Turlar</a>
+          <a href="buyurtma.html" class="footer-col-link">Buyurtma</a>
+        </div>
+      </div>
+
+      <p class="footer-copy">© 2026 Yo‘lchi · o‘quv loyihasi</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const form = document.getElementById('orderForm');
+      const turSelect = document.getElementById('tur');
+      const sanaInput = document.getElementById('sana');
+      const kishiInput = document.getElementById('kishi');
+      const statusBox = document.getElementById('formStatus');
+
+      const summaryTur = document.getElementById('summaryTur');
+      const summarySana = document.getElementById('summarySana');
+      const summaryKishi = document.getElementById('summaryKishi');
+      const summaryJami = document.getElementById('summaryJami');
+
+      function formatSum(amount) {
+        return amount.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' so‘m';
+      }
+
+      function updateSummary() {
+        const selectedOption = turSelect.options[turSelect.selectedIndex];
+        const unitPrice = Number(selectedOption.dataset.price || 450000);
+        const peopleCount = Math.max(1, Number(kishiInput.value || 2));
+        const dateValue = sanaInput.value.trim() || '14-dekabr';
+
+        summaryTur.textContent = selectedOption.value;
+        summarySana.textContent = dateValue;
+        summaryKishi.textContent = String(peopleCount);
+        summaryJami.textContent = formatSum(unitPrice * peopleCount);
+      }
+
+      turSelect.addEventListener('change', updateSummary);
+      sanaInput.addEventListener('input', updateSummary);
+      kishiInput.addEventListener('input', updateSummary);
+
+      form.addEventListener('submit', function (event) {
+        event.preventDefault();
+        const ism = document.getElementById('ism').value.trim();
+        const telefon = document.getElementById('telefon').value.trim();
+        updateSummary();
+        statusBox.textContent = `${ism || 'Hurmatli mijoz'}, buyurtmangiz qabul qilindi! Menejerimiz 30 daqiqa ichida ${telefon} raqamiga qo‘ng‘iroq qiladi.`;
+        statusBox.classList.add('visible');
+      });
+
+      updateSummary();
+    })();
+  </script>
+
+</body>
+</html>
