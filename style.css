@@ -1,0 +1,613 @@
+/* ==========================================================================
+   Yo‘lchi — Umumiy uslublar (style.css)
+   Barcha sahifalar (index.html, turlar.html, buyurtma.html) uchun yagona tizim
+   ========================================================================== */
+
+:root {
+  --asosiy: #0E7C86;
+  --asosiy-hover: #0B656E;
+  --toq: #0B2E33;
+  --och: #EAF6F7;
+  --matn: #0B2E33;
+  --kulrang: #557276;
+  --chegara: #D5E8EA;
+  --oq: #FFFFFF;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--matn);
+  background-color: var(--oq);
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ==========================================================================
+   Tugmalar
+   ========================================================================== */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px 26px;
+  border-radius: 12px;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.2;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.btn-primary {
+  background-color: var(--asosiy);
+  color: var(--oq);
+  border: 2px solid var(--asosiy);
+}
+
+.btn-primary:hover {
+  background-color: var(--asosiy-hover);
+  border-color: var(--asosiy-hover);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: var(--asosiy);
+  border: 2px solid var(--asosiy);
+}
+
+.btn-secondary:hover {
+  background-color: rgba(14, 124, 134, 0.08);
+}
+
+.btn-sm {
+  font-size: 15px;
+  padding: 13px 24px;
+}
+
+/* ==========================================================================
+   Header (umumiy qism — barcha sahifalarda bir xil)
+   ========================================================================== */
+.site-header {
+  background-color: var(--oq);
+  border-bottom: 1px solid var(--chegara);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-inner {
+  height: 88px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.logo-icon {
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+}
+
+.logo-text {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--matn);
+}
+
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  list-style: none;
+}
+
+.nav-link {
+  font-size: 17px;
+  font-weight: 500;
+  color: var(--kulrang);
+  transition: color 0.2s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--asosiy);
+}
+
+.nav-link.active {
+  font-weight: 600;
+}
+
+.header-phone {
+  font-size: 16px;
+  padding: 14px 26px;
+}
+
+/* ==========================================================================
+   Hero bo‘limi
+   ========================================================================== */
+.hero-section {
+  background-color: var(--och);
+  padding: 80px 0;
+}
+
+.hero-inner {
+  display: flex;
+  align-items: center;
+  gap: 64px;
+}
+
+.hero-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.hero-eyebrow {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--asosiy);
+  line-height: 1.2;
+}
+
+.hero-title {
+  font-size: 54px;
+  font-weight: 700;
+  line-height: 1.12;
+  color: var(--matn);
+}
+
+.hero-desc {
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--kulrang);
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.hero-media {
+  width: 560px;
+  height: 440px;
+  border-radius: 24px;
+  overflow: hidden;
+  flex-shrink: 0;
+  background-color: var(--oq);
+  border: 1px solid var(--chegara);
+}
+
+.hero-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ==========================================================================
+   Qidiruv paneli bo‘limi
+   ========================================================================== */
+.search-section {
+  background-color: var(--och);
+  padding-bottom: 64px;
+}
+
+.search-bar {
+  background-color: var(--oq);
+  border: 1px solid var(--chegara);
+  border-radius: 18px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.search-field {
+  flex: 1;
+  min-width: 0;
+  border: 1px solid var(--chegara);
+  border-radius: 10px;
+  padding: 10px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  background-color: var(--oq);
+  transition: border-color 0.2s ease;
+}
+
+.search-field:focus-within {
+  border-color: var(--asosiy);
+}
+
+.search-field label {
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--asosiy);
+}
+
+.search-field input,
+.search-field select {
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.25;
+  color: var(--matn);
+  width: 100%;
+}
+
+.search-field input::placeholder {
+  color: var(--kulrang);
+}
+
+/* ==========================================================================
+   Bo‘lim sarlavhalari va Panjaralar
+   ========================================================================== */
+.section-block {
+  padding: 72px 0;
+  background-color: var(--oq);
+}
+
+.section-header {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 36px;
+}
+
+.section-title {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.22;
+  color: var(--matn);
+}
+
+.section-subtitle {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.4;
+  color: var(--kulrang);
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+/* ==========================================================================
+   Tur kartochkasi (Bosh sahifa va Turlar sahifasida bir xil)
+   ========================================================================== */
+.tour-card {
+  background-color: var(--oq);
+  border: 1px solid var(--chegara);
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tour-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(11, 46, 51, 0.08);
+}
+
+.tour-card-media {
+  height: 240px;
+  width: 100%;
+  background-color: var(--och);
+  border-bottom: 1px solid var(--chegara);
+  overflow: hidden;
+}
+
+.tour-card-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.tour-card:hover .tour-card-media img {
+  transform: scale(1.03);
+}
+
+.tour-card-body {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+.tour-card-title {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--matn);
+}
+
+.tour-card-meta {
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.4;
+  color: var(--kulrang);
+}
+
+.tour-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 8px;
+  margin-top: auto;
+}
+
+.tour-card-price {
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--asosiy);
+}
+
+/* ==========================================================================
+   Afzallik kartochkasi (Nega Yo‘lchi?)
+   ========================================================================== */
+.feature-card {
+  background-color: var(--oq);
+  border: 1px solid var(--chegara);
+  border-radius: 16px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.feature-badge {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  background-color: rgba(14, 124, 134, 0.12);
+  color: var(--asosiy);
+  font-size: 18px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.feature-title {
+  font-size: 21px;
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--matn);
+}
+
+.feature-desc {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--kulrang);
+}
+
+/* ==========================================================================
+   Footer (umumiy qism — barcha sahifalarda bir xil)
+   ========================================================================== */
+.site-footer {
+  background-color: var(--toq);
+  color: var(--oq);
+  padding: 56px 0 32px;
+}
+
+.footer-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.footer-columns {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer-brand-name {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--oq);
+}
+
+.footer-brand-sub {
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.footer-col {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 16px;
+}
+
+.footer-col-title {
+  font-weight: 600;
+  color: var(--oq);
+}
+
+.footer-col-item,
+.footer-col-link {
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.75);
+  transition: color 0.2s ease;
+}
+
+.footer-col-link:hover {
+  color: var(--oq);
+}
+
+.footer-copy {
+  font-size: 14px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+/* ==========================================================================
+   Moslashuvchanlik (Responsive)
+   ========================================================================== */
+@media (max-width: 1260px) {
+  .container {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  .hero-media {
+    width: 48%;
+    height: 380px;
+  }
+}
+
+@media (max-width: 992px) {
+  .hero-inner {
+    flex-direction: column;
+    gap: 36px;
+  }
+
+  .hero-media {
+    width: 100%;
+    height: 340px;
+  }
+
+  .cards-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .search-bar {
+    flex-wrap: wrap;
+  }
+
+  .search-field {
+    min-width: 200px;
+  }
+}
+
+@media (max-width: 768px) {
+  .header-inner {
+    height: auto;
+    padding-top: 16px;
+    padding-bottom: 16px;
+    flex-wrap: wrap;
+  }
+
+  .header-nav {
+    width: 100%;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  .nav-links {
+    gap: 20px;
+  }
+
+  .hero-section {
+    padding: 48px 0;
+  }
+
+  .hero-title {
+    font-size: 38px;
+  }
+
+  .section-block {
+    padding: 48px 0;
+  }
+
+  .section-title {
+    font-size: 28px;
+  }
+
+  .cards-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .search-bar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .search-bar .btn {
+    width: 100%;
+  }
+}
